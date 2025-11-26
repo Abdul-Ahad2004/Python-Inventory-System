@@ -1,1 +1,1 @@
-# Pyhton-Inventory-System
+# Python-Inventory-System
